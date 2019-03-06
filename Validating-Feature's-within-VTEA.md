@@ -27,22 +27,22 @@ Before performing the validation you must ensure that you have the following dow
 
 ### Validating:
 1. Click the "Add Features" button to open the feature menu after performing segmentation on an image.
-[[images/Add_features.png]]
+<img src="images/Add_features.png" width="300" alt="Add Features">
 
 2. Add an analysis method to the feature workflow.
-[[images/Add_analysis.png]]
+<img src="images/Add_analysis.png" width="300" alt="Add analysis method">
 
 3. Select any of the analysis methods [listed above](#analysisList) that can be validated using scikit-learn.
 
 4. Select all of the options for your analysis method (e.g. amount of clusters, perplexity, iterations, etc.) and press the "Accept Changes" button to confirm your analysis method.
-[[images/Add_changes.png]]
+<img src="images/Accept_changes.png" width="300" alt="Add Features">
 
 5. If you want to perform validation on the analysis method, right-click on the block for the analysis method and select "Perform validation on this method" so that it has a check-mark next to it.
-[[images/Validation_menu.png]]
+<img src="images/Add_features.png" width="300" alt="Add Features">
 
 6. Repeat steps 2-5 until you have added all of the anaylsis methods that you need. Ensure that you have turned on validation for the methods that you need. Then select the "Find Features" button.
 [[images/Check_validation_menu.png]]
 
 7. After the analysis is complete, a file will be output into your current working directory that is titled "XX__validation_file_for_vtea.csv", where 'XX' is the name of the analysis method that was validated.
 
-The file output by the python script will either contain a column of numbers from 0-(n-1) where n is the amount of clusters you selected or multiple columns that give the coordinates of the data in t-SNE space. These files can be compared with the object csv that can be output from the MicroExplorer window. When validating a clustering method, note that scikit-learn may give a different ordering to the clusters than VTEA does.
+The file output by the python script will either contain a column of numbers from 0-(n-1) where n is the amount of clusters you selected or multiple columns that give the coordinates of the data in t-SNE space. These files can be compared with the object csv that can be generated from the MicroExplorer window. When validating a clustering method, note that scikit-learn may give a different ordering to the clusters than VTEA does.
