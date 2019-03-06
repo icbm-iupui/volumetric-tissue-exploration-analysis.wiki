@@ -35,10 +35,10 @@ Before performing the validation you must ensure that you have the following dow
 3. Select any of the analysis methods [listed above](#analysisList) that can be validated using scikit-learn.
 
 4. Select all of the options for your analysis method (e.g. amount of clusters, perplexity, iterations, etc.) and press the "Accept Changes" button to confirm your analysis method.
-<img src="images/Accept_changes.png" width="300" alt="Add Features">
+<img src="images/Accept_changes.png" width="300" alt="Accept Changes">
 
 5. If you want to perform validation on the analysis method, right-click on the block for the analysis method and select "Perform validation on this method" so that it has a check-mark next to it.
-<img src="images/Validation_menu.png" width="300" alt="Add Features">
+<img src="images/Validation_menu.png" width="300" alt="Validation Menu">
 
 6. Repeat steps 2-5 until you have added all of the anaylsis methods that you need. Ensure that you have turned on validation for the methods that you need. Then select the "Find Features" button.
 <img src="images/Check_validation_menu.png" alt="Check Validation Menu">
