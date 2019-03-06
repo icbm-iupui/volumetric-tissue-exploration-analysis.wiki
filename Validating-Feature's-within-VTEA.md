@@ -38,10 +38,10 @@ Before performing the validation you must ensure that you have the following dow
 <img src="images/Accept_changes.png" width="300" alt="Add Features">
 
 5. If you want to perform validation on the analysis method, right-click on the block for the analysis method and select "Perform validation on this method" so that it has a check-mark next to it.
-<img src="images/Add_features.png" width="300" alt="Add Features">
+<img src="images/Validation_menu.png" width="300" alt="Add Features">
 
 6. Repeat steps 2-5 until you have added all of the anaylsis methods that you need. Ensure that you have turned on validation for the methods that you need. Then select the "Find Features" button.
-[[images/Check_validation_menu.png]]
+<img src="images/Check_validation_menu.png" alt="Check Validation Menu">
 
 7. After the analysis is complete, a file will be output into your current working directory that is titled "XX__validation_file_for_vtea.csv", where 'XX' is the name of the analysis method that was validated.
 
