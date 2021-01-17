@@ -1,4 +1,4 @@
-ImageJ
+ImageJ/FIJI
 SciJava
 Imglib
 SMILE
