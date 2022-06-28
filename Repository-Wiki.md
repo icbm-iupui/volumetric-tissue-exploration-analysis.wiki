@@ -1,0 +1,1 @@
+This wiki is specifically for the [volumetric-tissue-exploration-analysis](https://github.com/icbm-iupui/volumetric-tissue-exploration-analysis) repository. To visit the Volumetric Tissue Exploration and Analysis software use wiki please visit: https://vtea.wiki/
